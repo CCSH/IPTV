@@ -1,0 +1,197 @@
+name: EPG Update
+on:
+  schedule:
+    - cron: '30 16,22,4,10 * * *'
+  workflow_dispatch:
+    inputs:
+      only_today:
+        description: '是否只保留今天的节目'
+        required: true
+        default: 'true'
+        type: choice
+        options:
+          - 'true'
+          - 'false'
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  run-job:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+          # 只需要脚本与根目录，跳过 13000+ 个台标文件
+          sparse-checkout: |
+            .github
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.10'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: 安装依赖
+        run: |
+          # opencc 用 pip 版，省掉 apt-get update+install 的 ~16s；
+          # wget / file 已预装在 ubuntu-22.04 镜像中，只有 gzip 显式保证
+          sudo apt-get install -y --no-install-recommends gzip
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: 下载合并去重
+        env:
+          ONLY_TODAY: ${{ github.event.inputs.only_today || 'true' }}
+          TZ: Asia/Shanghai
+        run: |
+          set -euo pipefail
+          # ===================== 源配置 =====================
+          EPG_SOURCES=(
+            "http://epg.51zmt.top:8000/e1.xml.gz"
+            "http://epg.51zmt.top:8000/e2.xml.gz"
+          )
+          # 清理
+          rm -rf *.xml *.gz temp_* || true
+
+          # 下载
+          INDEX=0
+          for URL in "${EPG_SOURCES[@]}"; do
+            TMP_RAW="temp_${INDEX}.raw"
+            echo "🔽 下载源[$INDEX]: $URL"
+            wget -q -T 20 -t 2 -O "$TMP_RAW" "$URL" || true
+            if [ -s "$TMP_RAW" ]; then
+              if file -b "$TMP_RAW" | grep -q gzip; then
+                gunzip -c "$TMP_RAW" > "temp_${INDEX}.xml"
+              else
+                mv "$TMP_RAW" "temp_${INDEX}.xml"
+              fi
+            else
+              echo "⚠️ 源[$INDEX]下载为空/失败"
+            fi
+            rm -f "$TMP_RAW"
+            INDEX=$((INDEX+1))
+          done
+
+          # 检查有效文件
+          # 用 set -- 计数而不是 ls|wc：pipefail 下 ls 无匹配会返回非 0，
+          # 配合 set -e 会让脚本在这里静默退出，后面的提示永远打不出来
+          set -- temp_*.xml
+          if [ ! -e "$1" ]; then
+            echo "❌ 所有源下载失败，无可用xml"
+            exit 1
+          fi
+          XML_COUNT=$#
+          echo "✅ 获取到 ${XML_COUNT} 个epg源文件"
+
+          # 繁简转换
+          python .github/scripts/opencc-t2s.py temp_*.xml
+
+          # ==================== 提取完整标签块 ====================
+          > temp_all.txt
+          FILE_IDX=0
+          for FILE in temp_*.xml; do
+            printf "FILEMARKER_%d\n" "$FILE_IDX" >> temp_all.txt
+            awk '
+              /^[ \t]*<channel / { inChan=1 }
+              inChan { print }
+              /^[ \t]*<\/channel>/ { inChan=0 }
+              /^[ \t]*<programme / { inProg=1 }
+              inProg { print }
+              /^[ \t]*<\/programme>/ { inProg=0 }
+            ' "$FILE" >> temp_all.txt
+            FILE_IDX=$((FILE_IDX+1))
+          done
+
+          TODAY=$(date +%Y%m%d)
+          awk -v today="$TODAY" -v isToday="$ONLY_TODAY" '
+            /^FILEMARKER_/ {
+              num = $0
+              sub(/^FILEMARKER_/, "", num)
+              file_idx = num + 0
+              next
+            }
+            # channel 去重
+            /<channel / {
+              id = ""
+              if (match($0, /id="[^"]*"/)) {
+                id = substr($0, RSTART+4, RLENGTH-5)
+              }
+              skip_chan = (id != "" && seen_c[id]++)
+              if (skip_chan) in_skip_chan = 1
+            }
+            in_skip_chan {
+              if (/<\/channel>/) in_skip_chan = 0
+              next
+            }
+            # programme：先判断 start 是否当天，不是整块删
+            /<programme / {
+              s = ""
+              if (match($0, /start="[^"]*"/)) {
+                s = substr($0, RSTART+7, RLENGTH-8)
+              }
+              date = substr(s, 1, 8)
+              if (isToday == "true" && date != today) {
+                in_skip_prog = 1
+                next
+              }
+              c = ""
+              if (match($0, /channel="[^"]*"/)) {
+                c = substr($0, RSTART+9, RLENGTH-10)
+              }
+              key = c "," date
+              if (key != "," && key in seen_p && seen_p[key] < file_idx) {
+                in_skip_prog = 1
+              } else if (key != ",") {
+                seen_p[key] = file_idx
+              }
+            }
+            in_skip_prog {
+              if (/<\/programme>/) in_skip_prog = 0
+              next
+            }
+            1
+          ' temp_all.txt > temp_clean.txt
+
+          # ==================== 固定头部 ====================
+          cat > e.xml << 'EOF'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <tv generator-info-name="CCSH的聚合EPG" generator-info-url="https://github.com/CCSH/IPTV">
+          EOF
+          cat temp_clean.txt >> e.xml
+          echo "</tv>" >> e.xml
+
+          # 上游时间字段用的是 +0000 标记但值本身就是北京时间，
+          # 属于上游的数据问题，这里只需把标记改成 +0800，时间值不动
+          sed -i 's/+0000/+0800/g' e.xml
+          sed -i 's/ *--免费使用//g' e.xml
+          # 占位描述没有任何信息量，去掉可显著减小体积
+          if grep -v '<desc>暂无节目描述</desc>' e.xml > temp_nodec.xml && [ -s temp_nodec.xml ]; then
+            mv temp_nodec.xml e.xml
+          else
+            echo "⚠️ 跳过 desc 过滤（结果为空或 grep 无匹配）"
+            rm -f temp_nodec.xml
+          fi
+
+          # 结构校验：解析失败/无频道/无节目时不要覆盖已发布内容
+          python .github/scripts/verify-epg.py e.xml
+
+          # 压缩：-n 去掉时间戳，内容不变时 gz 也不变，避免无意义提交
+          gzip -9 -n -c e.xml > e.xml.gz
+
+          # 清理临时文件
+          rm -rf temp_*
+          echo "🎉 处理完成，输出 e.xml / e.xml.gz"
+
+      - name: 提交并推送结果
+        run: |
+          bash .github/scripts/push-if-changed.sh \
+            "EPG Update: $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')(CST)" \
+            e.xml e.xml.gz
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

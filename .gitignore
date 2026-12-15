@@ -1,0 +1,14 @@
+# 运行/编辑产物
+*.log
+log.txt
+*.tmp
+temp_*
+xml_files/
+__pycache__/
+*.pyc
+
+# 本地实验与编辑器
+.venv/
+.DS_Store
+.idea/
+.vscode/
