@@ -76,6 +76,9 @@ https://ilook.epg.one/5CM5SY98BF24PL/2
 https://iptv-org.github.io/iptv/index.m3u
 https://xn--6orr3pi6g9uu.top/zb/zb.txt
 https://live.zhoujie218.top/tv/iptv4.txt
+https://zb.7778.uk/
+http://47.120.41.246:8025/vip/jar/zb.php
+https://zb.7778.uk/starlink.m3u
 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u
 https://live.hacks.tools/tv/ipv4/categories/电影频道.m3u
 https://live.hacks.tools/tv/ipv4/categories/儿童频道.m3u
