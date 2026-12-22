@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://gh-proxy.com/https://github.com/CCSH/IPTV/raw/refs/heads/main/e.xml.gz"
-#EXTINF:-1  tvg-name="20261222 09:55" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/20261222%2009%3A55.png"  group-title="更新时间",20261222 09:55
+#EXTINF:-1  tvg-name="20261223 07:59" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/20261223%2007%3A59.png"  group-title="更新时间",20261223 07:59
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8
 #EXTINF:-1  tvg-name="CCTV1" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV1.png"  group-title="央视频道",CCTV1
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8
@@ -880,7 +880,7 @@ http://120.87.4.25:80/PLTV/88888973/224/3221226611/10000100000000060000000001611
 #EXTINF:-1  tvg-name="央视台球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png"  group-title="央视频道",央视台球
 http://120.87.19.109:80/PLTV/88888973/224/3221226611/10000100000000060000000001611741_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xR7bq7sbdG5WZxPHcmgcCXAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
 #EXTINF:-1  tvg-name="央视台球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png"  group-title="央视频道",央视台球
-http://204315.xyz:20204/rtp/233.18.204.177:5140
+http://14.145.187.183:4022/rtp/239.253.43.21:5146
 #EXTINF:-1  tvg-name="风云足球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png"  group-title="央视频道",风云足球
 http://192.151.150.154/live/fyzq.m3u8
 #EXTINF:-1  tvg-name="风云足球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png"  group-title="央视频道",风云足球
@@ -946,7 +946,7 @@ http://120.87.4.9:80/PLTV/88888973/224/3221226608/100001000000000600000000016117
 #EXTINF:-1  tvg-name="高尔夫网球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png"  group-title="央视频道",高尔夫网球
 http://120.87.19.109:80/PLTV/88888973/224/3221226608/10000100000000060000000001611736_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xvhXeVRnXeVkADSWG7oojgwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
 #EXTINF:-1  tvg-name="高尔夫网球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png"  group-title="央视频道",高尔夫网球
-http://60.4.28.142:4000/rtp/239.253.93.122:6465
+http://117.8.140.103:8834/rtp/225.1.2.169:5002
 #EXTINF:-1  tvg-name="世界地理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png"  group-title="央视频道",世界地理
 http://192.151.150.154/live/sjdl.m3u8
 #EXTINF:-1  tvg-name="世界地理" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png"  group-title="央视频道",世界地理
@@ -1118,11 +1118,11 @@ http://47.97.252.137:8088/daili/ysjp.m3u8?line=0
 #EXTINF:-1  tvg-name="央视文化精品" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png"  group-title="央视频道",央视文化精品
 http://120.87.19.109:80/PLTV/88888973/224/3221226630/10000100000000060000000001611768_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xt5UYK35obMahrReLP0ScLAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
 #EXTINF:-1  tvg-name="央视文化精品" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png"  group-title="央视频道",央视文化精品
-http://124.235.218.154:8800/rtp/239.37.0.83:5540
+http://111.167.224.156:4022/rtp/225.1.2.177:5002
 #EXTINF:-1  tvg-name="央视文化精品" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png"  group-title="央视频道",央视文化精品
-http://121.199.48.54/live1/jsbv2b.m3u8?id=ysjp&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=ysjp&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="央视文化精品" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png"  group-title="央视频道",央视文化精品
-http://121.199.48.54/live1/jsbv1.m3u8?id=ysjp&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=ysjp&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="卫生健康" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png"  group-title="央视频道",卫生健康
 http://104.152.209.49:8181/720p/wsjk.m3u8
 #EXTINF:-1  tvg-name="卫生健康" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png"  group-title="央视频道",卫生健康
@@ -1154,9 +1154,9 @@ http://47.97.252.137:8088/daili/wsjk.m3u8?line=0
 #EXTINF:-1  tvg-name="卫生健康" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png"  group-title="央视频道",卫生健康
 http://14.145.187.183:4022/rtp/239.77.0.212:5146
 #EXTINF:-1  tvg-name="卫生健康" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png"  group-title="央视频道",卫生健康
-http://121.199.48.54/live1/jsbv2b.m3u8?id=wsjk&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=wsjk&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="卫生健康" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png"  group-title="央视频道",卫生健康
-http://121.199.48.54/live1/jsbv1.m3u8?id=wsjk&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=wsjk&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="电视指南" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png"  group-title="央视频道",电视指南
 http://173.208.212.130:8181/720p/dszn.m3u8
 #EXTINF:-1  tvg-name="电视指南" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png"  group-title="央视频道",电视指南
@@ -1196,7 +1196,7 @@ http://120.87.4.9:80/PLTV/88888973/224/3221226624/100001000000000600000000016117
 #EXTINF:-1  tvg-name="电视指南" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png"  group-title="央视频道",电视指南
 http://120.87.19.109:80/PLTV/88888973/224/3221226624/10000100000000060000000001611738_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xUw3qQoaqQzWaw/QnHEm1IgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
 #EXTINF:-1  tvg-name="电视指南" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png"  group-title="央视频道",电视指南
-http://111.227.173.10:4022/rtp/239.254.201.217:7250
+http://124.235.218.154:8800/rtp/239.37.0.115:5540
 #EXTINF:-1  tvg-name="老故事" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%80%81%E6%95%85%E4%BA%8B.png"  group-title="央视频道",老故事
 http://204.12.221.218:8181/3m1080p/lgs.m3u8
 #EXTINF:-1  tvg-name="老故事" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%80%81%E6%95%85%E4%BA%8B.png"  group-title="央视频道",老故事
@@ -1228,11 +1228,11 @@ https://my9.ltd/tv/migu/?pid=884121956
 #EXTINF:-1  tvg-name="老故事" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%80%81%E6%95%85%E4%BA%8B.png"  group-title="央视频道",老故事
 http://xch819.cn:7788/884121956
 #EXTINF:-1  tvg-name="老故事" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%80%81%E6%95%85%E4%BA%8B.png"  group-title="央视频道",老故事
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=20261222060245d7c13765e3f549f6a8baec934d8f3d86&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261222060245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=218.28.233.106&SecurityKey=20261222060245&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b68619b24eb13e01215a4fdd4d790c81
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=2026122306024460d37dce215a463eaaf0490920940eb5&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261223060244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=218.28.233.106&SecurityKey=20261223060244&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=621fb85cd56d6f00392c32568043a2d3
 #EXTINF:-1  tvg-name="老故事" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%80%81%E6%95%85%E4%BA%8B.png"  group-title="央视频道",老故事
-http://14.145.187.183:4022/rtp/239.77.1.197:5146
+http://114.228.118.145:7788/884121956
 #EXTINF:-1  tvg-name="老故事" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%80%81%E6%95%85%E4%BA%8B.png"  group-title="央视频道",老故事
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=20261221100245566010c216a64d69b0b2133359d5bfe0&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261221100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=218.28.233.106&SecurityKey=20261221100245&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4bf85fb85050614c5c72c8808ca59bc5
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=202612221002459a3f5e7892854e2093fbf977bd185420&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261222100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=218.28.233.106&SecurityKey=20261222100245&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=820b692ec661039bbcb14baf5119b893
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png"  group-title="央视频道",发现之旅
 http://192.151.150.154/live/fxzl.m3u8
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png"  group-title="央视频道",发现之旅
@@ -1256,11 +1256,11 @@ https://my9.ltd/tv/migu/?pid=624878970
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png"  group-title="央视频道",发现之旅
 http://xch819.cn:7788/624878970
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png"  group-title="央视频道",发现之旅
-http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=20261222060245ef9feccffcfe45a0ac1cd7e863c5933c&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261222060245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261222060245&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=70a6c105793e65403dfb1d45fe309679
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=20261223060245d8a11f6e38824a89b8e090418be7e39e&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261223060245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261223060245&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7ada6cbd7547ead324323659044859da
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png"  group-title="央视频道",发现之旅
-http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=2026122110024534e199d29b8849848508a7ed06c317ee&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261221100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261221100245&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8971020dc17df25460b16672c51ca9b3
+http://114.228.118.145:7788/624878970
 #EXTINF:-1  tvg-name="发现之旅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png"  group-title="央视频道",发现之旅
-http://14.145.187.183:4022/rtp/239.77.1.112:5146
+http://hlsztemgsplive.miguvideo.com:8080/wd_r3/cnr/faxianzhilv/1000/index.m3u8?msisdn=20261222100245870bd1214eb741f2bc7ede2ae1ddbe2c&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261222100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=218.28.233.106&SecurityKey=20261222100245&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f8ef304ef1af5c24678b4057dd3fecfa
 #EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png"  group-title="央视频道",CCTV4K
 http://107.150.60.122/live/cctv4k.m3u8
 #EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png"  group-title="央视频道",CCTV4K
@@ -1285,8 +1285,6 @@ http://60.4.28.14:8077/rtp/239.253.92.219:6228
 http://106.59.3.189:55555/rtp/239.200.200.202:8784
 #EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png"  group-title="央视频道",CCTV4K
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv4k
-#EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png"  group-title="央视频道",CCTV4K
-http://124.235.218.154:8800/rtp/239.37.0.34:5540
 #EXTINF:-1  tvg-name="CCTV4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png"  group-title="央视频道",CCTV4K
 http://14.145.187.183:4022/rtp/239.77.1.180:5146
 #EXTINF:-1  tvg-name="CCTV8K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8K.png"  group-title="央视频道",CCTV8K
@@ -1366,21 +1364,21 @@ http://gslbmgsplive.miguvideo.com/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png"  group-title="央视频道",CETV2
 http://xch819.cn:7788/923287211
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png"  group-title="央视频道",CETV2
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=20261222080251f5d3b202269f43ceb9007a2fea894126&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261222080251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=218.28.233.106&SecurityKey=20261222080251&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8d7055fa3d25f512d6ab28bada06ca7c
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=2026122304025255b32b45e22a4b41b1d84aa189687a72&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261223040252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=218.28.233.106&SecurityKey=20261223040252&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=dde1959e2f85ebb2959655ed3dfae6eb
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png"  group-title="央视频道",CETV2
 http://42.237.223.183:8899/rtp/225.1.4.165:1206
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png"  group-title="央视频道",CETV2
+http://114.254.95.167:4022/rtp/239.3.1.54:4120
+#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png"  group-title="央视频道",CETV2
 http://114.254.36.150:8888/rtp/239.3.1.54:4120
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png"  group-title="央视频道",CETV2
-http://1.56.158.197:4022/rtp/229.58.190.59:5000
-#EXTINF:-1  tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png"  group-title="央视频道",CETV2
-http://124.64.217.222:8686/rtp/239.3.1.54:4120
+http://123.118.52.88:8686/rtp/239.3.1.54:4120
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png"  group-title="央视频道",CETV2
 http://111.122.65.130:4000/rtp/238.255.2.221:5999
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png"  group-title="央视频道",CETV2
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=202612210802529f42bfe7c3564b88b51108003153c6c7&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261221080252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=218.28.233.106&SecurityKey=20261221080252&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a3dad4ce07d20f9d18cf6ff5452f55b5
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=20261222080251f5d3b202269f43ceb9007a2fea894126&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261222080251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=218.28.233.106&SecurityKey=20261222080251&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8d7055fa3d25f512d6ab28bada06ca7c
 #EXTINF:-1  tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png"  group-title="央视频道",CETV2
-http://14.145.187.183:4022/rtp/239.77.0.28:5146
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv2/50/20240709/index.m3u8?msisdn=202612221202531311c492e2d04befb693200f043e44aa&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261222120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=218.28.233.106&SecurityKey=20261222120253&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f22124f611817118fcd5b0b1b0a07396
 #EXTINF:-1  tvg-name="CETV3" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV3.png"  group-title="央视频道",CETV3
 http://192.151.150.154/live/cetv3.m3u8
 #EXTINF:-1  tvg-name="CETV3" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV3.png"  group-title="央视频道",CETV3
@@ -1418,15 +1416,15 @@ http://183.11.239.36:808/hls/79/index.m3u8
 #EXTINF:-1  tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png"  group-title="央视频道",CETV4
 http://xch819.cn:7788/923287339
 #EXTINF:-1  tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png"  group-title="央视频道",CETV4
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=2026122304025266d3ffde991b4dbc99e113588838a8c9&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261223040252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=218.28.233.106&SecurityKey=20261223040252&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=abdf5aedadb46845900da39217d3179e
+#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png"  group-title="央视频道",CETV4
+http://114.254.95.167:4022/rtp/239.3.1.56:4120
+#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png"  group-title="央视频道",CETV4
+http://27.223.9.202:4001/rtp/239.253.254.116:8000
+#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png"  group-title="央视频道",CETV4
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=202612220802526ed948b416014afaa245f4e408b3f3d3&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261222080252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=218.28.233.106&SecurityKey=20261222080252&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8e916ea4b796106b922895ae8d87dffe
 #EXTINF:-1  tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png"  group-title="央视频道",CETV4
-http://124.64.217.222:8686/rtp/239.3.1.56:4120
-#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png"  group-title="央视频道",CETV4
-http://14.145.187.183:4022/rtp/239.253.43.40:5146
-#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png"  group-title="央视频道",CETV4
-http://14.145.187.183:4022/rtp/239.253.43.114:5146
-#EXTINF:-1  tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png"  group-title="央视频道",CETV4
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=2026122108025298d93abb93e548a89165dd02b4fb4b06&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261221080252&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=218.28.233.106&SecurityKey=20261221080252&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a778e5fe337f5804ec86a9a7bd2056eb
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=20261222120253358e09a9b8b0497d85cbbbab0f7c6ada&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261222120253&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=218.28.233.106&SecurityKey=20261222120253&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bdc180cd2c2d909ca383a66b003e4241
 #EXTINF:-1  tvg-name="湖南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",湖南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8
 #EXTINF:-1  tvg-name="湖南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",湖南卫视
@@ -2698,11 +2696,11 @@ http://206.187.210.30/sf/yt.php?l=0&type=play&id=kbws
 #EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",康巴卫视
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=kbws
 #EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",康巴卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",康巴卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=kbws&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/xuexi1.m3u8?id=kbws&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="康巴卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",康巴卫视
-http://121.199.48.54/live1/kbws.m3u8?id=kbws&usign=B9DxNmeS96QQK0Bydk1dPQ@@referer=https://www.kangbatv.com/@@
+http://121.199.48.54/live1/kbws.m3u8?id=kbws&usign=rZ3q6CQzh_zqnL_pM80-yg@@referer=https://www.kangbatv.com/@@
 #EXTINF:-1  tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",安多卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225659/index.m3u8
 #EXTINF:-1  tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",安多卫视
@@ -2724,11 +2722,11 @@ http://206.187.210.30/sf/yt.php?l=0&type=play&id=qhzy
 #EXTINF:-1  tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",安多卫视
 https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqinghd#https://liveout.xntv.tv/a65jur/96iln2.m3u8#https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqing
 #EXTINF:-1  tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",安多卫视
-http://121.199.48.54/live1/xuexi1.m3u8?id=qhzy&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/xuexi1.m3u8?id=qhzy&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",安多卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=qhzy&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/xuexi.m3u8?id=qhzy&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="安多卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",安多卫视
-http://121.199.48.54/live1/qhtv.m3u8?id=qhzy&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/qhtv.m3u8?id=qhzy&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="三沙卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",三沙卫视
 http://204.12.221.218:8181/3m1080p/ssws.m3u8
 #EXTINF:-1  tvg-name="三沙卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",三沙卫视
@@ -2964,9 +2962,9 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=snnl
 #EXTINF:-1  tvg-name="农林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",农林卫视
 http://222.90.21.30:9901/hls/66/index.m3u8#http://gxlive.snrtv.com/nlws-SD.m3u8
 #EXTINF:-1  tvg-name="农林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",农林卫视
-http://121.199.48.54/live1/jsbv2b.m3u8?id=snnl&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=snnl&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="农林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",农林卫视
-http://121.199.48.54/live1/jsbv1.m3u8?id=snnl&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=snnl&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",海峡卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226342/index.m3u8
 #EXTINF:-1  tvg-name="海峡卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png"  group-title="卫视频道",海峡卫视
@@ -3223,8 +3221,6 @@ https://o11.163189.xyz/stream/tvb/tvbp/#http://r.jdshipin.com/Nr5jq
 http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAxMi8wLnRz&key=888
 #EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png"  group-title="港澳台",TVBPlus
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=864891801886160784&line=0&token=xxx
-#EXTINF:-1  tvg-name="TVBPlus" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPlus.png"  group-title="港澳台",TVBPlus
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=2
 #EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB%E6%98%9F%E6%B2%B3.png"  group-title="港澳台",TVB星河
 http://cdn5.163189.xyz/163189/tvbxh
 #EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB%E6%98%9F%E6%B2%B3.png"  group-title="港澳台",TVB星河
@@ -3264,7 +3260,7 @@ http://tv.cloudcdn.me:80/live.ts?channelId=133057&uid=10223&deviceMac=00:1A:79:F
 #EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB%E6%98%9F%E6%B2%B3.png"  group-title="港澳台",TVB星河
 http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1  tvg-name="TVB星河" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB%E6%98%9F%E6%B2%B3.png"  group-title="港澳台",TVB星河
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=2
+http://120.198.95.220:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1  tvg-name="TVB翡翠台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB%E7%BF%A1%E7%BF%A0%E5%8F%B0.png"  group-title="港澳台",TVB翡翠台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1  tvg-name="TVB翡翠台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVB%E7%BF%A1%E7%BF%A0%E5%8F%B0.png"  group-title="港澳台",TVB翡翠台
@@ -3381,8 +3377,6 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
 http://iptv12k.com:35461/live/8032022060101/452381/1012.m3u8
 #EXTINF:-1  tvg-name="无线新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png"  group-title="港澳台",无线新闻
 http://iptv12k.com:35461/live/test167/12345/1012.m3u8
-#EXTINF:-1  tvg-name="无线新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png"  group-title="港澳台",无线新闻
-http://ktpremium.world:2095/live/80996723/20332/492389.ts
 #EXTINF:-1  tvg-name="ViuTV" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png"  group-title="港澳台",ViuTV
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 #EXTINF:-1  tvg-name="ViuTV" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png"  group-title="港澳台",ViuTV
@@ -3409,8 +3403,6 @@ http://iptv12k.com:35461/live/test167/12345/1008.m3u8
 https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 #EXTINF:-1  tvg-name="ViuTV" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png"  group-title="港澳台",ViuTV
 http://ktpremium.world:2095/live/80996723/20332/870528.ts
-#EXTINF:-1  tvg-name="ViuTV" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/ViuTV.png"  group-title="港澳台",ViuTV
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=2
 #EXTINF:-1  tvg-name="NowJelli" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/NowJelli.png"  group-title="港澳台",NowJelli
 http://ktpremium.world:2095/live/80996723/20332/910952.ts
 #EXTINF:-1  tvg-name="八大娱乐台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E5%A8%B1%E4%B9%90%E5%8F%B0.png"  group-title="港澳台",八大娱乐台
@@ -3429,8 +3421,6 @@ http://iptv12k.com:35461/live/8032022060101/452381/1284.m3u8
 http://iptv12k.com:35461/live/test167/12345/1284.m3u8
 #EXTINF:-1  tvg-name="八大戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",八大戏剧台
 http://62.210.89.250:24696/?id=2879d592d7a5fe35
-#EXTINF:-1  tvg-name="八大戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",八大戏剧台
-https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8
 #EXTINF:-1  tvg-name="八大第一台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80%E5%8F%B0.png"  group-title="港澳台",八大第一台
 http://61.221.215.25:8800/hls/55/index.m3u8
 #EXTINF:-1  tvg-name="八大第一台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80%E5%8F%B0.png"  group-title="港澳台",八大第一台
@@ -3438,11 +3428,13 @@ http://iptv12k.com:35461/live/8032022060101/452381/1282.m3u8
 #EXTINF:-1  tvg-name="八大第一台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80%E5%8F%B0.png"  group-title="港澳台",八大第一台
 http://iptv12k.com:35461/live/test167/12345/1282.m3u8
 #EXTINF:-1  tvg-name="八大第一台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80%E5%8F%B0.png"  group-title="港澳台",八大第一台
-https://hrtv.118138.xyz/hr/5YWr5aSn56ys5LiA5Y-w.m3u8
+http://45.192.97.170:8880/play/339440.m3u8
 #EXTINF:-1  tvg-name="八大精彩台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%B2%BE%E5%BD%A9%E5%8F%B0.png"  group-title="港澳台",八大精彩台
 http://45.192.97.170:8880/play/1329.m3u8
 #EXTINF:-1  tvg-name="八大精彩台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%B2%BE%E5%BD%A9%E5%8F%B0.png"  group-title="港澳台",八大精彩台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=46&s=3
+#EXTINF:-1  tvg-name="八大精彩台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%B2%BE%E5%BD%A9%E5%8F%B0.png"  group-title="港澳台",八大精彩台
+http://ktpremium.world:2095/live/80996723/20332/995280.ts
 #EXTINF:-1  tvg-name="八大综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",八大综合台
 https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
 #EXTINF:-1  tvg-name="八大综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",八大综合台
@@ -3451,8 +3443,6 @@ http://61.221.215.25:8800/hls/56/index.m3u8
 http://iptv12k.com:35461/live/8032022060101/452381/1283.m3u8
 #EXTINF:-1  tvg-name="八大综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",八大综合台
 http://iptv12k.com:35461/live/test167/12345/1283.m3u8
-#EXTINF:-1  tvg-name="八大综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",八大综合台
-http://ktpremium.world:2095/live/80996723/20332/995281.ts
 #EXTINF:-1  tvg-name="八大综艺台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E8%89%BA%E5%8F%B0.png"  group-title="港澳台",八大综艺台
 https://tv.iill.top/litv/4gtv-4gtv039
 #EXTINF:-1  tvg-name="八大综艺台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AB%E5%A4%A7%E7%BB%BC%E8%89%BA%E5%8F%B0.png"  group-title="港澳台",八大综艺台
@@ -3467,8 +3457,6 @@ http://iptv12k.com:35461/live/8032022060101/452381/1286.m3u8
 http://iptv12k.com:35461/live/test167/12345/1286.m3u8
 #EXTINF:-1  tvg-name="三立台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="港澳台",三立台湾台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=51&s=3
-#EXTINF:-1  tvg-name="三立台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="港澳台",三立台湾台
-http://ktpremium.world:2095/live/80996723/20332/1003298.ts
 #EXTINF:-1  tvg-name="三立戏剧" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E6%88%8F%E5%89%A7.png"  group-title="港澳台",三立戏剧
 http://61.221.215.25:8800/hls/41/index.m3u8
 #EXTINF:-1  tvg-name="三立戏剧" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E6%88%8F%E5%89%A7.png"  group-title="港澳台",三立戏剧
@@ -3491,8 +3479,6 @@ http://iptv12k.com:35461/live/test167/12345/1285.m3u8
 https://www.youtube.com/watch?v=ZSKIiW54rtQ
 #EXTINF:-1  tvg-name="三立新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",三立新闻台
 http://ktpremium.world:2095/live/80996723/20332/515184.ts
-#EXTINF:-1  tvg-name="三立新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",三立新闻台
-http://ktpremium.world:2095/live/80996723/20332/515185.ts
 #EXTINF:-1  tvg-name="三立综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",三立综合台
 http://4gtv.cnlive.club/channel/45c7d3e3/index.m3u8?q=1782639885837
 #EXTINF:-1  tvg-name="三立综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",三立综合台
@@ -3502,17 +3488,11 @@ https://tv.iill.top/4gtv/169
 #EXTINF:-1  tvg-name="三立综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",三立综合台
 https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
 #EXTINF:-1  tvg-name="三立综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",三立综合台
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=52&s=3
+http://ktpremium.world:2095/live/80996723/20332/877054.ts
 #EXTINF:-1  tvg-name="三立都会台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E9%83%BD%E4%BC%9A%E5%8F%B0.png"  group-title="港澳台",三立都会台
 http://iptv12k.com:35461/live/8032022060101/452381/1287.m3u8
 #EXTINF:-1  tvg-name="三立都会台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E9%83%BD%E4%BC%9A%E5%8F%B0.png"  group-title="港澳台",三立都会台
 http://iptv12k.com:35461/live/test167/12345/1287.m3u8
-#EXTINF:-1  tvg-name="三立都会台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E9%83%BD%E4%BC%9A%E5%8F%B0.png"  group-title="港澳台",三立都会台
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=53&s=3
-#EXTINF:-1  tvg-name="三立都会台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E9%83%BD%E4%BC%9A%E5%8F%B0.png"  group-title="港澳台",三立都会台
-http://ktpremium.world:2095/live/80996723/20332/1003300.ts
-#EXTINF:-1  tvg-name="三立都会台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E9%83%BD%E4%BC%9A%E5%8F%B0.png"  group-title="港澳台",三立都会台
-http://ktpremium.world:2095/live/80996723/20332/1113874.ts
 #EXTINF:-1  tvg-name="中天亚洲台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E4%BA%9A%E6%B4%B2%E5%8F%B0.png"  group-title="港澳台",中天亚洲台
 https://tv.iill.top/litv/4gtv-4gtv109
 #EXTINF:-1  tvg-name="中天亚洲台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E4%BA%9A%E6%B4%B2%E5%8F%B0.png"  group-title="港澳台",中天亚洲台
@@ -3521,18 +3501,12 @@ http://ktpremium.world:2095/live/80996723/20332/25987.ts
 http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=133119
 #EXTINF:-1  tvg-name="中天亚洲台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E4%BA%9A%E6%B4%B2%E5%8F%B0.png"  group-title="港澳台",中天亚洲台
 http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:F2:0F:96&channelId=133119
-#EXTINF:-1  tvg-name="中天亚洲台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E4%BA%9A%E6%B4%B2%E5%8F%B0.png"  group-title="港澳台",中天亚洲台
-http://194.147.100.152/jsy/p3.php/?id=twMZoDpMXCg3S7IXKeu89w&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
 #EXTINF:-1  tvg-name="中天娱乐台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E5%A8%B1%E4%B9%90%E5%8F%B0.png"  group-title="港澳台",中天娱乐台
 https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
 #EXTINF:-1  tvg-name="中天娱乐台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E5%A8%B1%E4%B9%90%E5%8F%B0.png"  group-title="港澳台",中天娱乐台
 http://iptv12k.com:35461/live/8032022060101/452381/1277.m3u8
 #EXTINF:-1  tvg-name="中天娱乐台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E5%A8%B1%E4%B9%90%E5%8F%B0.png"  group-title="港澳台",中天娱乐台
 http://iptv12k.com:35461/live/test167/12345/1277.m3u8
-#EXTINF:-1  tvg-name="中天娱乐台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E5%A8%B1%E4%B9%90%E5%8F%B0.png"  group-title="港澳台",中天娱乐台
-http://194.147.100.152/jsy/p3.php/?id=Ea8Jx_71a6JTm2Dhrd_DsQ&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
-#EXTINF:-1  tvg-name="中天娱乐台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E5%A8%B1%E4%B9%90%E5%8F%B0.png"  group-title="港澳台",中天娱乐台
-https://iptv.yang-1989.xyz/tw/zzmfbv.m3u8
 #EXTINF:-1  tvg-name="中天新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",中天新闻台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1  tvg-name="中天新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",中天新闻台
@@ -3577,10 +3551,6 @@ http://ktpremium.world:2095/live/80996723/20332/870539.ts
 http://31.43.191.125:8080/restream/restream/34898
 #EXTINF:-1  tvg-name="中天综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",中天综合台
 http://ktpremium.world:2095/live/80996723/20332/1003299.ts
-#EXTINF:-1  tvg-name="中天综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",中天综合台
-http://194.147.100.152/jsy/p3.php/?id=6-XF526IpeH2zJKtNpLiuA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
-#EXTINF:-1  tvg-name="中天综合台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E7%BB%BC%E5%90%88%E5%8F%B0.png"  group-title="港澳台",中天综合台
-https://iptv.yang-1989.xyz/tw/8vnhcd.m3u8
 #EXTINF:-1  tvg-name="中视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86.png"  group-title="港澳台",中视
 http://4gtv.cnlive.club/channel/n722644d8/index.m3u8?q=1782639885837
 #EXTINF:-1  tvg-name="中视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86.png"  group-title="港澳台",中视
@@ -3595,10 +3565,6 @@ http://iptv12k.com:35461/live/8032022060101/452381/1291.m3u8
 http://62.210.89.250:24696/?id=57d3d6ca11d35ecd
 #EXTINF:-1  tvg-name="中视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86.png"  group-title="港澳台",中视
 http://211.72.174.95:8113/0.ts
-#EXTINF:-1  tvg-name="中视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86.png"  group-title="港澳台",中视
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=3
-#EXTINF:-1  tvg-name="中视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86.png"  group-title="港澳台",中视
-http://ktpremium.world:2095/live/80996723/20332/515019.ts
 #EXTINF:-1  tvg-name="中视新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB.png"  group-title="港澳台",中视新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
 #EXTINF:-1  tvg-name="中视新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB.png"  group-title="港澳台",中视新闻
@@ -3627,6 +3593,8 @@ http://iptv12k.com:35461/live/test167/12345/1274.m3u8
 http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAwOC8wLnRz&key=888
 #EXTINF:-1  tvg-name="中视经典" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png"  group-title="港澳台",中视经典
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=8
+#EXTINF:-1  tvg-name="中视经典" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png"  group-title="港澳台",中视经典
+http://ktpremium.world:2095/live/80996723/20332/726090.ts
 #EXTINF:-1  tvg-name="中视菁采台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E8%8F%81%E9%87%87%E5%8F%B0.png"  group-title="港澳台",中视菁采台
 http://167.88.62.43:64009/0.ts
 #EXTINF:-1  tvg-name="中视菁采台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E8%8F%81%E9%87%87%E5%8F%B0.png"  group-title="港澳台",中视菁采台
@@ -3639,6 +3607,8 @@ http://iptv12k.com:35461/live/8032022060101/452381/1273.m3u8
 http://iptv12k.com:35461/live/test167/12345/1273.m3u8
 #EXTINF:-1  tvg-name="中视菁采台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E8%8F%81%E9%87%87%E5%8F%B0.png"  group-title="港澳台",中视菁采台
 http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAwOS8wLnRz&key=888
+#EXTINF:-1  tvg-name="中视菁采台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E8%8F%81%E9%87%87%E5%8F%B0.png"  group-title="港澳台",中视菁采台
+http://ktpremium.world:2095/live/80996723/20332/684837.ts
 #EXTINF:-1  tvg-name="民视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86.png"  group-title="港澳台",民视
 http://4gtv.cnlive.club/channel/n7222a63c/index.m3u8?q=1782639885837
 #EXTINF:-1  tvg-name="民视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86.png"  group-title="港澳台",民视
@@ -3667,6 +3637,8 @@ http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
 https://tv.iill.top/litv/4gtv-4gtv001
 #EXTINF:-1  tvg-name="民视台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="港澳台",民视台湾台
 https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
+#EXTINF:-1  tvg-name="民视台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png"  group-title="港澳台",民视台湾台
+http://ktpremium.world:2095/live/80996723/20332/918589.ts
 #EXTINF:-1  tvg-name="民视影剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%BD%B1%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",民视影剧台
 http://iptv.4666888.xyz/iptv2A.php?id=53
 #EXTINF:-1  tvg-name="民视影剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%BD%B1%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",民视影剧台
@@ -3705,12 +3677,6 @@ http://45.192.97.170:8880/play/1312.m3u8
 http://211.72.174.95:8117/0.ts
 #EXTINF:-1  tvg-name="民视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",民视新闻台
 http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-#EXTINF:-1  tvg-name="民视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",民视新闻台
-https://meilikeai.cn/krhygeg7
-#EXTINF:-1  tvg-name="民视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",民视新闻台
-http://ktpremium.world:2095/live/80996723/20332/515191.ts
-#EXTINF:-1  tvg-name="民视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",民视新闻台
-http://ktpremium.world:2095/live/80996723/20332/515192.ts
 #EXTINF:-1  tvg-name="民视旅游台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%97%85%E6%B8%B8%E5%8F%B0.png"  group-title="港澳台",民视旅游台
 https://tv.iill.top/litv/litv-ftv07
 #EXTINF:-1  tvg-name="民视旅游台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%97%85%E6%B8%B8%E5%8F%B0.png"  group-title="港澳台",民视旅游台
@@ -3749,16 +3715,12 @@ http://62.210.89.250:24696/?id=e0fe9b2bd4f471e1
 https://tv.iill.top/litv/4gtv-4gtv042
 #EXTINF:-1  tvg-name="东森幼幼台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E5%B9%BC%E5%B9%BC%E5%8F%B0.png"  group-title="港澳台",东森幼幼台
 http://62.210.89.250:24696/?id=c1e9f8f44748a771
-#EXTINF:-1  tvg-name="东森幼幼台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E5%B9%BC%E5%B9%BC%E5%8F%B0.png"  group-title="港澳台",东森幼幼台
-https://iptv.yang-1989.xyz/tw/gp368x.m3u8
 #EXTINF:-1  tvg-name="东森戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",东森戏剧台
 https://cdn.qd.je/163189.php?id=dsxj
 #EXTINF:-1  tvg-name="东森戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",东森戏剧台
 http://iptv12k.com:35461/live/test167/12345/1255.m3u8
 #EXTINF:-1  tvg-name="东森戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",东森戏剧台
 http://iptv12k.com:35461/live/8032022060101/452381/1255.m3u8
-#EXTINF:-1  tvg-name="东森戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",东森戏剧台
-https://iptv.yang-1989.xyz/tw/epdep5.m3u8
 #EXTINF:-1  tvg-name="东森戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",东森戏剧台
 http://ktpremium.world:2095/live/80996723/20332/1003296.ts
 #EXTINF:-1  tvg-name="东森新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",东森新闻台
@@ -3782,13 +3744,11 @@ http://211.72.174.95:8138/0.ts
 #EXTINF:-1  tvg-name="东森新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",东森新闻台
 http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1  tvg-name="东森新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",东森新闻台
-http://ktpremium.world:2095/live/80996723/20332/1003297.ts
+http://ktpremium.world:2095/live/80996723/20332/870544.ts
 #EXTINF:-1  tvg-name="东森新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",东森新闻台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=524d539ec5fb663b&t=802204363905019412&line=2&token=xxx
 #EXTINF:-1  tvg-name="东森新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",东森新闻台
 https://my5353.com/dsxw
-#EXTINF:-1  tvg-name="东森新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",东森新闻台
-http://ktpremium.world:2095/live/80996723/20332/870544.ts
 #EXTINF:-1  tvg-name="东森洋片台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%B4%8B%E7%89%87%E5%8F%B0.png"  group-title="港澳台",东森洋片台
 https://cdn.qd.je/163189.php?id=dsyp
 #EXTINF:-1  tvg-name="东森洋片台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%B4%8B%E7%89%87%E5%8F%B0.png"  group-title="港澳台",东森洋片台
@@ -3808,7 +3768,7 @@ http://jy.bhzz.today:2026/YY1/WMHS.php?id=404c047310e78077&t=283159593080775747&
 #EXTINF:-1  tvg-name="东森洋片台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%B4%8B%E7%89%87%E5%8F%B0.png"  group-title="港澳台",东森洋片台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=404c047310e78077&t=1142712795347248801&line=1&token=xxx
 #EXTINF:-1  tvg-name="东森洋片台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E6%B4%8B%E7%89%87%E5%8F%B0.png"  group-title="港澳台",东森洋片台
-https://iptv.yang-1989.xyz/tw/sdstcq.m3u8
+https://live.catvod.com/live.php?id=ettvwestern
 #EXTINF:-1  tvg-name="东森电影台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E7%94%B5%E5%BD%B1%E5%8F%B0.png"  group-title="港澳台",东森电影台
 https://cdn.qd.je/163189.php?id=dsdy
 #EXTINF:-1  tvg-name="东森电影台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%9C%E6%A3%AE%E7%94%B5%E5%BD%B1%E5%8F%B0.png"  group-title="港澳台",东森电影台
@@ -3871,8 +3831,6 @@ https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=3
 #EXTINF:-1  tvg-name="华视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8E%E8%A7%86.png"  group-title="港澳台",华视
 http://211.72.174.95:8114/0.ts
-#EXTINF:-1  tvg-name="华视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8E%E8%A7%86.png"  group-title="港澳台",华视
-http://ktpremium.world:2095/live/80996723/20332/515017.ts
 #EXTINF:-1  tvg-name="华视新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB.png"  group-title="港澳台",华视新闻
 http://4gtv.cnlive.club/channel/n692bc32c/index.m3u8?q=1782639885837
 #EXTINF:-1  tvg-name="华视新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB.png"  group-title="港澳台",华视新闻
@@ -3889,8 +3847,6 @@ https://www.youtube.com/watch?v=yBL-3VU-F8Q
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=3
 #EXTINF:-1  tvg-name="华视新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB.png"  group-title="港澳台",华视新闻
 http://45.192.97.170:8880/play/1311.m3u8
-#EXTINF:-1  tvg-name="华视新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB.png"  group-title="港澳台",华视新闻
-http://194.147.100.152/jsy/p3.php/?id=Hz8JkQSrgZAifd92SHiiAA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
 #EXTINF:-1  tvg-name="华视新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8E%E8%A7%86%E6%96%B0%E9%97%BB.png"  group-title="港澳台",华视新闻
 http://ktpremium.world:2095/live/80996723/20332/918584.ts
 #EXTINF:-1  tvg-name="华艺中文台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8E%E8%89%BA%E4%B8%AD%E6%96%87%E5%8F%B0.png"  group-title="港澳台",华艺中文台
@@ -3935,6 +3891,10 @@ http://iptv12k.com:35461/live/8032022060101/452381/1236.m3u8
 http://zby.lskk.top/cdnlive.php?mode=play&id=79c7f8374ac31ebe8db8767247903099&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 #EXTINF:-1  tvg-name="纬来电影台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1%E5%8F%B0.png"  group-title="港澳台",纬来电影台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=fc7ad76c4c1e4938&t=571723351199299738&line=1&token=xxx
+#EXTINF:-1  tvg-name="纬来电影台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1%E5%8F%B0.png"  group-title="港澳台",纬来电影台
+http://ktpremium.world:2095/live/80996723/20332/515159.ts
+#EXTINF:-1  tvg-name="纬来电影台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1%E5%8F%B0.png"  group-title="港澳台",纬来电影台
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=fc7ad76c4c1e4938&t=930682800252461675&line=0&token=xxx
 #EXTINF:-1  tvg-name="纬来精彩台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BA%AC%E6%9D%A5%E7%B2%BE%E5%BD%A9%E5%8F%B0.png"  group-title="港澳台",纬来精彩台
 http://61.221.215.25:8800/hls/48/index.m3u8
 #EXTINF:-1  tvg-name="纬来精彩台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BA%AC%E6%9D%A5%E7%B2%BE%E5%BD%A9%E5%8F%B0.png"  group-title="港澳台",纬来精彩台
@@ -3959,8 +3919,6 @@ http://jy.bhzz.today:2026/YY1/WMHS.php?id=74cc4c3b644c367a&t=447241286617493388&
 http://4gtv.cnlive.club/channel/3ed78a45/index.m3u8?q=1782639885837
 #EXTINF:-1  tvg-name="靖天卡通台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png"  group-title="港澳台",靖天卡通台
 http://62.210.89.250:24696/?id=0821154f8149fd93
-#EXTINF:-1  tvg-name="靖天卡通台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E5%8D%A1%E9%80%9A%E5%8F%B0.png"  group-title="港澳台",靖天卡通台
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=3
 #EXTINF:-1  tvg-name="靖天国际" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E5%9B%BD%E9%99%85.png"  group-title="港澳台",靖天国际
 https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
 #EXTINF:-1  tvg-name="靖天戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",靖天戏剧台
@@ -3973,6 +3931,8 @@ https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv058&token=https://t.me/GPT_858
 http://62.210.89.250:24696/?id=7bb03341cdb60c9a
 #EXTINF:-1  tvg-name="靖天戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",靖天戏剧台
 http://zby.lskk.top/cdnlive.php?mode=play&id=7523f262f2a702630ac401b50879c11c&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
+#EXTINF:-1  tvg-name="靖天戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",靖天戏剧台
+http://ktpremium.world:2095/live/80996723/20332/918600.ts
 #EXTINF:-1  tvg-name="靖天日本台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E6%97%A5%E6%9C%AC%E5%8F%B0.png"  group-title="港澳台",靖天日本台
 http://4gtv.cnlive.club/channel/3f1816f7/index.m3u8?q=1782639885837
 #EXTINF:-1  tvg-name="靖天日本台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E6%97%A5%E6%9C%AC%E5%8F%B0.png"  group-title="港澳台",靖天日本台
@@ -3989,6 +3949,8 @@ https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
 https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv055&token=https://t.me/GPT_858
 #EXTINF:-1  tvg-name="靖天映画" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E6%98%A0%E7%94%BB.png"  group-title="港澳台",靖天映画
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=3
+#EXTINF:-1  tvg-name="靖天映画" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E6%98%A0%E7%94%BB.png"  group-title="港澳台",靖天映画
+http://ktpremium.world:2095/live/80996723/20332/900862.ts
 #EXTINF:-1  tvg-name="靖天欢乐台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E6%AC%A2%E4%B9%90%E5%8F%B0.png"  group-title="港澳台",靖天欢乐台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=3
 #EXTINF:-1  tvg-name="靖天电影台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1%E5%8F%B0.png"  group-title="港澳台",靖天电影台
@@ -4037,8 +3999,6 @@ http://iptv.4666888.xyz/iptv2A.php?id=42
 http://62.210.89.250:24696/?id=ecd7b147502db4a5
 #EXTINF:-1  tvg-name="靖洋戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",靖洋戏剧台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=3
-#EXTINF:-1  tvg-name="靖洋戏剧台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9D%96%E6%B4%8B%E6%88%8F%E5%89%A7%E5%8F%B0.png"  group-title="港澳台",靖洋戏剧台
-http://ktpremium.world:2095/live/80996723/20332/900861.ts
 #EXTINF:-1  tvg-name="龙华偶像" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E5%81%B6%E5%83%8F.png"  group-title="港澳台",龙华偶像
 http://cdn5.163189.xyz/163189/lhox
 #EXTINF:-1  tvg-name="龙华偶像" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E5%81%B6%E5%83%8F.png"  group-title="港澳台",龙华偶像
@@ -4072,9 +4032,11 @@ https://8.fast.hidns.vip/163189/lhxj
 #EXTINF:-1  tvg-name="龙华戏剧" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E6%88%8F%E5%89%A7.png"  group-title="港澳台",龙华戏剧
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=c47a015df8a7d023&t=427852316647779636&line=0&token=xxx
 #EXTINF:-1  tvg-name="龙华戏剧" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E6%88%8F%E5%89%A7.png"  group-title="港澳台",龙华戏剧
-https://cdn.qd.je/163189.php?id=lhxj
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=c47a015df8a7d023&t=585526781553747976&line=2&token=xxx
 #EXTINF:-1  tvg-name="龙华戏剧" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E6%88%8F%E5%89%A7.png"  group-title="港澳台",龙华戏剧
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=c47a015df8a7d023&t=249147651430844083&line=1&token=xxx
+http://ktpremium.world:2095/live/80996723/20332/515083.ts
+#EXTINF:-1  tvg-name="龙华戏剧" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E6%88%8F%E5%89%A7.png"  group-title="港澳台",龙华戏剧
+https://cdn.qd.je/163189.php?id=lhxj
 #EXTINF:-1  tvg-name="龙华洋片" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E6%B4%8B%E7%89%87.png"  group-title="港澳台",龙华洋片
 http://cdn5.163189.xyz/163189/lhyp
 #EXTINF:-1  tvg-name="龙华洋片" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E6%B4%8B%E7%89%87.png"  group-title="港澳台",龙华洋片
@@ -4085,8 +4047,6 @@ http://iptv.4666888.xyz/iptv2A.php?id=57
 https://cdn8.163189.xyz/live/lhyp/stream.m3u8
 #EXTINF:-1  tvg-name="龙华洋片" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E6%B4%8B%E7%89%87.png"  group-title="港澳台",龙华洋片
 https://8.fast.hidns.vip/163189/lhyp
-#EXTINF:-1  tvg-name="龙华洋片" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E6%B4%8B%E7%89%87.png"  group-title="港澳台",龙华洋片
-https://cdn.qd.je/163189.php?id=lhyp
 #EXTINF:-1  tvg-name="龙华电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E7%94%B5%E5%BD%B1.png"  group-title="港澳台",龙华电影
 http://cdn.qd.je/163189.php?id=lhdy
 #EXTINF:-1  tvg-name="龙华电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E7%94%B5%E5%BD%B1.png"  group-title="港澳台",龙华电影
@@ -4109,6 +4069,10 @@ https://cdn8.163189.xyz/live/lhdy/stream.m3u8
 https://8.fast.hidns.vip/163189/lhdy
 #EXTINF:-1  tvg-name="龙华电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E7%94%B5%E5%BD%B1.png"  group-title="港澳台",龙华电影
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=3
+#EXTINF:-1  tvg-name="龙华电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E7%94%B5%E5%BD%B1.png"  group-title="港澳台",龙华电影
+https://cdn.qd.je/163189.php?id=lhdy
+#EXTINF:-1  tvg-name="龙华电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E7%94%B5%E5%BD%B1.png"  group-title="港澳台",龙华电影
+http://ktpremium.world:2095/live/80996723/20332/918602.ts
 #EXTINF:-1  tvg-name="龙华经典" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E7%BB%8F%E5%85%B8.png"  group-title="港澳台",龙华经典
 http://cdn5.163189.xyz/163189/lhjd
 #EXTINF:-1  tvg-name="龙华经典" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E7%BB%8F%E5%85%B8.png"  group-title="港澳台",龙华经典
@@ -4122,7 +4086,7 @@ https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
 #EXTINF:-1  tvg-name="龙华经典" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E7%BB%8F%E5%85%B8.png"  group-title="港澳台",龙华经典
 https://8.fast.hidns.vip/163189/lhjd
 #EXTINF:-1  tvg-name="龙华经典" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E5%8D%8E%E7%BB%8F%E5%85%B8.png"  group-title="港澳台",龙华经典
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=3
+http://ktpremium.world:2095/live/80996723/20332/1029148.ts
 #EXTINF:-1  tvg-name="龙祥时代" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BE%99%E7%A5%A5%E6%97%B6%E4%BB%A3.png"  group-title="港澳台",龙祥时代
 https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 #EXTINF:-1  tvg-name="台视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%B0%E8%A7%86.png"  group-title="港澳台",台视
@@ -4137,8 +4101,6 @@ http://iptv12k.com:35461/live/8032022060101/452381/1290.m3u8
 http://62.210.89.250:24696/?id=34eb834ceab867a6
 #EXTINF:-1  tvg-name="台视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%B0%E8%A7%86.png"  group-title="港澳台",台视
 http://211.72.174.95:8112/0.ts
-#EXTINF:-1  tvg-name="台视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%B0%E8%A7%86.png"  group-title="港澳台",台视
-http://ktpremium.world:2095/live/80996723/20332/515021.ts
 #EXTINF:-1  tvg-name="台视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png"  group-title="港澳台",台视新闻台
 http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
 #EXTINF:-1  tvg-name="HBO" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HBO.png"  group-title="港澳台",HBO
@@ -4153,6 +4115,8 @@ http://31.43.191.125:8080/restream/restream/34571
 http://iptv12k.com:35461/live/test167/12345/1266.m3u8
 #EXTINF:-1  tvg-name="HBO" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HBO.png"  group-title="港澳台",HBO
 http://iptv12k.com:35461/live/8032022060101/452381/1266.m3u8
+#EXTINF:-1  tvg-name="HBO" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HBO.png"  group-title="港澳台",HBO
+http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 #EXTINF:-1  tvg-name="CHC动作电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png"  group-title="电影",CHC动作电影
 http://198.204.228.26/live/chcdz.m3u8
 #EXTINF:-1  tvg-name="CHC动作电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png"  group-title="电影",CHC动作电影
@@ -4270,9 +4234,9 @@ http://hzzzz530.com:4022/udp/239.69.1.241:11088
 #EXTINF:-1  tvg-name="CHC影迷电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png"  group-title="电影",CHC影迷电影
 http://xch819.cn:7788/952383261
 #EXTINF:-1  tvg-name="CHC影迷电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png"  group-title="电影",CHC影迷电影
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/chcymdy/50/20250415/index.m3u8?msisdn=202612220802515c1fc186f29f43c5be08258d7c3f3a6e&mdspid=&spid=699004&netType=0&sid=5910022176&pid=2028597139&timestamp=20261222080251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=952383261&ParentNodeID=-99&assertID=5910022176&client_ip=218.28.233.106&SecurityKey=20261222080251&promotionId=&mvid=5900006704&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=36dcbfa7d813c4c2972f93d23fdeca62
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/chcymdy/50/20250415/index.m3u8?msisdn=202612230402510eb641ac86d44dcd8432889de343e1ca&mdspid=&spid=699004&netType=0&sid=5910022176&pid=2028597139&timestamp=20261223040251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=952383261&ParentNodeID=-99&assertID=5910022176&client_ip=218.28.233.106&SecurityKey=20261223040251&promotionId=&mvid=5900006704&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=83c4aa7f053cefa2d45d9f4887d27c54
 #EXTINF:-1  tvg-name="CHC影迷电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png"  group-title="电影",CHC影迷电影
-http://27.223.9.202:4001/rtp/239.253.254.154:8000
+http://114.228.118.145:7788/952383261
 #EXTINF:-1  tvg-name="amc电影台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/amc%E7%94%B5%E5%BD%B1%E5%8F%B0.png"  group-title="电影",amc电影台
 http://61.221.215.25:8800/hls/43/index.m3u8
 #EXTINF:-1  tvg-name="美亚电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BE%8E%E4%BA%9A%E7%94%B5%E5%BD%B1.png"  group-title="电影",美亚电影
@@ -4296,13 +4260,15 @@ http://123.118.61.80:8686/rtp/239.3.1.250:8001
 #EXTINF:-1  tvg-name="淘电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%98%E7%94%B5%E5%BD%B1.png"  group-title="电影",淘电影
 http://mingjd.cn:7077/rtp/239.3.1.250:8001
 #EXTINF:-1  tvg-name="淘电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%98%E7%94%B5%E5%BD%B1.png"  group-title="电影",淘电影
-http://114.254.36.150:8888/rtp/239.3.1.250:8001
+http://1.203.174.137:8180/rtp/225.1.8.38:8002
 #EXTINF:-1  tvg-name="淘电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%98%E7%94%B5%E5%BD%B1.png"  group-title="电影",淘电影
-http://123.112.210.241:4022/rtp/239.3.1.250:8001
+http://123.118.52.88:8686/rtp/239.3.1.250:8001
 #EXTINF:-1  tvg-name="淘电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%98%E7%94%B5%E5%BD%B1.png"  group-title="电影",淘电影
 http://106.120.39.86:4022/rtp/225.1.8.38:8002
 #EXTINF:-1  tvg-name="淘电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%98%E7%94%B5%E5%BD%B1.png"  group-title="电影",淘电影
-http://124.64.217.222:8686/rtp/239.3.1.250:8001
+http://114.254.36.150:8888/rtp/239.3.1.250:8001
+#EXTINF:-1  tvg-name="淘电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%98%E7%94%B5%E5%BD%B1.png"  group-title="电影",淘电影
+http://114.254.95.167:4022/rtp/239.3.1.250:8001
 #EXTINF:-1  tvg-name="经典电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BB%8F%E5%85%B8%E7%94%B5%E5%BD%B1.png"  group-title="电影",经典电影
 http://4gtv.cnlive.club/channel/n2eb7240a/index.m3u8?q=1782639885837
 #EXTINF:-1  tvg-name="经典电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BB%8F%E5%85%B8%E7%94%B5%E5%BD%B1.png"  group-title="电影",经典电影
@@ -4346,9 +4312,9 @@ https://yg.ygbox.de5.net/huya.php?id=11352876
 #EXTINF:-1  tvg-name="周星驰" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%91%A8%E6%98%9F%E9%A9%B0.png"  group-title="电影",周星驰
 http://alist.xicp.fun:35455/yy/1382736808#https://live.metshop.top/yy/1382736808
 #EXTINF:-1  tvg-name="周星驰" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%91%A8%E6%98%9F%E9%A9%B0.png"  group-title="电影",周星驰
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hyzxc&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hyzxc&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="周星驰" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%91%A8%E6%98%9F%E9%A9%B0.png"  group-title="电影",周星驰
-http://121.199.48.54/live1/jsbv1.m3u8?id=hyzxc&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=hyzxc&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="李连杰" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%9D%8E%E8%BF%9E%E6%9D%B0.png"  group-title="电影",李连杰
 https://live.iill.top/huya/11342390
 #EXTINF:-1  tvg-name="洪金宝" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B4%AA%E9%87%91%E5%AE%9D.png"  group-title="电影",洪金宝
@@ -4392,9 +4358,9 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=hylzy&usign=v86cak0v3OACGPqNp9J4Nw
 #EXTINF:-1  tvg-name="林正英" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%9E%97%E6%AD%A3%E8%8B%B1.png"  group-title="电影",林正英
 https://yg.ygbox.de5.net/huya.php?id=11342421
 #EXTINF:-1  tvg-name="林正英" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%9E%97%E6%AD%A3%E8%8B%B1.png"  group-title="电影",林正英
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hylzy&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hylzy&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="林正英" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%9E%97%E6%AD%A3%E8%8B%B1.png"  group-title="电影",林正英
-http://121.199.48.54/live1/jsbv1.m3u8?id=hylzy&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=hylzy&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="甄子丹" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%84%E5%AD%90%E4%B8%B9.png"  group-title="电影",甄子丹
 https://live.iill.top/huya/11352935
 #EXTINF:-1  tvg-name="甄子丹" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%84%E5%AD%90%E4%B8%B9.png"  group-title="电影",甄子丹
@@ -4581,8 +4547,6 @@ https://live.iill.top/huya/11601971
 https://lbds.us.ci/11601971
 #EXTINF:-1  tvg-name="电影_贺岁" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E5%BD%B1_%E8%B4%BA%E5%B2%81.png"  group-title="电影",电影_贺岁
 http://tv.zimtv.cn/tv/player/api/huya.php?id=11601971
-#EXTINF:-1  tvg-name="电影_贺岁" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E5%BD%B1_%E8%B4%BA%E5%B2%81.png"  group-title="电影",电影_贺岁
-http://live.metshop.top/huya/11601971?cdn=alicdn
 #EXTINF:-1  tvg-name="电影_贺岁片" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E5%BD%B1_%E8%B4%BA%E5%B2%81%E7%89%87.png"  group-title="电影",电影_贺岁片
 https://lbds.us.ci/11601986
 #EXTINF:-1  tvg-name="电影_贺岁片" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%B5%E5%BD%B1_%E8%B4%BA%E5%B2%81%E7%89%87.png"  group-title="电影",电影_贺岁片
@@ -4613,8 +4577,6 @@ http://www.goodiptv.club/douyu/4246519
 http://live.nctv.top/douyu1.php?id=3637778
 #EXTINF:-1  tvg-name="动作影院" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%A8%E4%BD%9C%E5%BD%B1%E9%99%A2.png"  group-title="电影",动作影院
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=HNbgwe&tk=FgM0vQMejxvG
-#EXTINF:-1  tvg-name="动作影院" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%A8%E4%BD%9C%E5%BD%B1%E9%99%A2.png"  group-title="电影",动作影院
-http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1  tvg-name="喜剧影院" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%96%9C%E5%89%A7%E5%BD%B1%E9%99%A2.png"  group-title="电影",喜剧影院
 http://173.208.234.146/live/vlxjyy.m3u8
 #EXTINF:-1  tvg-name="喜剧影院" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%96%9C%E5%89%A7%E5%BD%B1%E9%99%A2.png"  group-title="电影",喜剧影院
@@ -4640,9 +4602,9 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=hsomyy&usign=v86cak0v3OACGPqNp9J4Nw
 #EXTINF:-1  tvg-name="欧美影院" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%AC%A7%E7%BE%8E%E5%BD%B1%E9%99%A2.png"  group-title="电影",欧美影院
 http://121.199.48.54/live1/jsbv1.m3u8?id=hsomyy&usign=v86cak0v3OACGPqNp9J4Nw
 #EXTINF:-1  tvg-name="欧美影院" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%AC%A7%E7%BE%8E%E5%BD%B1%E9%99%A2.png"  group-title="电影",欧美影院
-http://121.199.48.54/live1/jsbv2b.m3u8?id=hsomyy&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=hsomyy&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="欧美影院" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%AC%A7%E7%BE%8E%E5%BD%B1%E9%99%A2.png"  group-title="电影",欧美影院
-http://121.199.48.54/live1/jsbv1.m3u8?id=hsomyy&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=hsomyy&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="麓山迷踪" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BA%93%E5%B1%B1%E8%BF%B7%E8%B8%AA.png"  group-title="电影",麓山迷踪
 http://zzy789.xyz/douyu1.php?id=4505431
 #EXTINF:-1  tvg-name="华语经典" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8E%E8%AF%AD%E7%BB%8F%E5%85%B8.png"  group-title="电影",华语经典
@@ -4661,6 +4623,8 @@ http://159.75.85.63:35455/huya/11342397#http://cfss.cc/cdn/hy/11342397.m3u8
 ,http://1.94.31.214:35455/yy/1382737888
 #EXTINF:-1  tvg-name="你是我的荣耀" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BD%A0%E6%98%AF%E6%88%91%E7%9A%84%E8%8D%A3%E8%80%80.png"  group-title="电视剧",你是我的荣耀
 http://live.ottiptv.cc/huya/11352920
+#EXTINF:-1  tvg-name="你是我的荣耀" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BD%A0%E6%98%AF%E6%88%91%E7%9A%84%E8%8D%A3%E8%80%80.png"  group-title="电视剧",你是我的荣耀
+https://lunbo.ottiptv.cc/yy/1354931488
 #EXTINF:-1  tvg-name="士兵突击" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A3%AB%E5%85%B5%E7%AA%81%E5%87%BB.png"  group-title="电视剧",士兵突击
 https://live.iill.top/huya/11342430
 #EXTINF:-1  tvg-name="士兵突击" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A3%AB%E5%85%B5%E7%AA%81%E5%87%BB.png"  group-title="电视剧",士兵突击
@@ -4671,6 +4635,8 @@ http://live.ottiptv.cc/yy/1354936131
 http://alist.xicp.fun:35455/yy/1355142167#https://live.metshop.top/yy/1355142167
 #EXTINF:-1  tvg-name="狂飙" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%8B%82%E9%A3%99.png"  group-title="电视剧",狂飙
 ,http://1.94.31.214:35455/yy/1355142167
+#EXTINF:-1  tvg-name="大江大河" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A7%E6%B1%9F%E5%A4%A7%E6%B2%B3.png"  group-title="电视剧",大江大河
+https://lunbo.ottiptv.cc/yy/1382736806
 #EXTINF:-1  tvg-name="射雕英雄传" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B0%84%E9%9B%95%E8%8B%B1%E9%9B%84%E4%BC%A0.png"  group-title="电视剧",射雕英雄传
 http://tv.zimtv.cn/tv/player/api/huya.php?id=23824164
 #EXTINF:-1  tvg-name="神雕侠侣" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A5%9E%E9%9B%95%E4%BE%A0%E4%BE%A3.png"  group-title="电视剧",神雕侠侣
@@ -4740,6 +4706,8 @@ http://live.ottiptv.cc/huya/30080146
 #EXTINF:-1  tvg-name="寻秦记" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AF%BB%E7%A7%A6%E8%AE%B0.png"  group-title="电视剧",寻秦记
 http://tv.zimtv.cn/tv/player/api/huya.php?id=29465848
 #EXTINF:-1  tvg-name="寻秦记" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AF%BB%E7%A7%A6%E8%AE%B0.png"  group-title="电视剧",寻秦记
+https://lunbo.ottiptv.cc/yy/1382749900
+#EXTINF:-1  tvg-name="寻秦记" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AF%BB%E7%A7%A6%E8%AE%B0.png"  group-title="电视剧",寻秦记
 http://2.itv.nctv.top:54321/yy/1382749900#http://www.xzbn.site:35455/yy/1382749900
 #EXTINF:-1  tvg-name="寻秦记" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AF%BB%E7%A7%A6%E8%AE%B0.png"  group-title="电视剧",寻秦记
 http://alist.xicp.fun:35455/yy/1382749900#,https://live.metshop.top/yy/1382749900
@@ -4756,11 +4724,15 @@ http://alist.xicp.fun:35455/yy/1356043643#https://live.metshop.top/yy/1356043643
 #EXTINF:-1  tvg-name="新白娘子传奇" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E7%99%BD%E5%A8%98%E5%AD%90%E4%BC%A0%E5%A5%87.png"  group-title="电视剧",新白娘子传奇
 http://live.ottiptv.cc/yy/1354490667
 #EXTINF:-1  tvg-name="新白娘子传奇" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E7%99%BD%E5%A8%98%E5%AD%90%E4%BC%A0%E5%A5%87.png"  group-title="电视剧",新白娘子传奇
+https://lunbo.ottiptv.cc/yy/1354930969
+#EXTINF:-1  tvg-name="新白娘子传奇" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E7%99%BD%E5%A8%98%E5%AD%90%E4%BC%A0%E5%A5%87.png"  group-title="电视剧",新白娘子传奇
 http://alist.xicp.fun:35455/yy/1354490667#https://live.metshop.top/yy/1354490667#http://43.138.170.29:35455/yy/1354930969
 #EXTINF:-1  tvg-name="新白娘子传奇" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E7%99%BD%E5%A8%98%E5%AD%90%E4%BC%A0%E5%A5%87.png"  group-title="电视剧",新白娘子传奇
 ,http://1.94.31.214:35455/yy/1354930969
 #EXTINF:-1  tvg-name="钟馗传说" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%92%9F%E9%A6%97%E4%BC%A0%E8%AF%B4.png"  group-title="电视剧",钟馗传说
 http://alist.xicp.fun:35455/yy/1382736839#https://live.metshop.top/yy/1382736839
+#EXTINF:-1  tvg-name="宝莲灯前传" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%9D%E8%8E%B2%E7%81%AF%E5%89%8D%E4%BC%A0.png"  group-title="电视剧",宝莲灯前传
+https://lunbo.ottiptv.cc/yy/1354931631
 #EXTINF:-1  tvg-name="父母爱情" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%88%B6%E6%AF%8D%E7%88%B1%E6%83%85.png"  group-title="电视剧",父母爱情
 http://173.208.234.146/live/lbfumuaiqing.m3u8
 #EXTINF:-1  tvg-name="红楼梦" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BA%A2%E6%A5%BC%E6%A2%A6.png"  group-title="电视剧",红楼梦
@@ -4784,9 +4756,13 @@ http://alist.xicp.fun:35455/yy/1354936241#https://live.metshop.top/yy/1354936241
 #EXTINF:-1  tvg-name="宰相刘罗锅" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%B0%E7%9B%B8%E5%88%98%E7%BD%97%E9%94%85.png"  group-title="电视剧",宰相刘罗锅
 http://alist.xicp.fun:35455/yy/1353892468#https://lunbo.freetv.top/yy/1353892468
 #EXTINF:-1  tvg-name="神医喜来乐" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A5%9E%E5%8C%BB%E5%96%9C%E6%9D%A5%E4%B9%90.png"  group-title="电视剧",神医喜来乐
+https://lunbo.ottiptv.cc/yy/1382714119
+#EXTINF:-1  tvg-name="神医喜来乐" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A5%9E%E5%8C%BB%E5%96%9C%E6%9D%A5%E4%B9%90.png"  group-title="电视剧",神医喜来乐
 http://alist.xicp.fun:35455/yy/1382714119#https://live.metshop.top/yy/1382714119#https://lunbo.freetv.top/yy/1382714119
 #EXTINF:-1  tvg-name="神医喜来乐" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A5%9E%E5%8C%BB%E5%96%9C%E6%9D%A5%E4%B9%90.png"  group-title="电视剧",神医喜来乐
 ,http://1.94.31.214:35455/yy/1382714119
+#EXTINF:-1  tvg-name="伪装者" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BC%AA%E8%A3%85%E8%80%85.png"  group-title="电视剧",伪装者
+https://lunbo.ottiptv.cc/yy/1354936244
 #EXTINF:-1  tvg-name="伪装者" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BC%AA%E8%A3%85%E8%80%85.png"  group-title="电视剧",伪装者
 http://alist.xicp.fun:35455/yy/1382851593#https://lunbo.freetv.top/yy/1382851593
 #EXTINF:-1  tvg-name="雍正王朝" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%9B%8D%E6%AD%A3%E7%8E%8B%E6%9C%9D.png"  group-title="电视剧",雍正王朝
@@ -4827,6 +4803,8 @@ https://lbds.us.ci/29465857
 ,http://1.94.31.214:35455/yy/1382735574
 #EXTINF:-1  tvg-name="欢乐颂" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%AC%A2%E4%B9%90%E9%A2%82.png"  group-title="电视剧",欢乐颂
 http://zzy789.xyz/douyu1.php?id=3756989
+#EXTINF:-1  tvg-name="苦乐村官" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%8B%A6%E4%B9%90%E6%9D%91%E5%AE%98.png"  group-title="电视剧",苦乐村官
+https://lunbo.ottiptv.cc/yy/1382736864
 #EXTINF:-1  tvg-name="武林外传" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%AD%A6%E6%9E%97%E5%A4%96%E4%BC%A0.png"  group-title="电视剧",武林外传
 http://173.208.234.146/live/lbwlwz.m3u8
 #EXTINF:-1  tvg-name="新水浒传" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E6%B0%B4%E6%B5%92%E4%BC%A0.png"  group-title="电视剧",新水浒传
@@ -4840,7 +4818,11 @@ http://live.ottiptv.cc/yy/1352811698
 #EXTINF:-1  tvg-name="康熙微服私访记" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E7%86%99%E5%BE%AE%E6%9C%8D%E7%A7%81%E8%AE%BF%E8%AE%B0.png"  group-title="电视剧",康熙微服私访记
 ,http://1.94.31.214:35455/yy/1352811698
 #EXTINF:-1  tvg-name="正阳门下" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%AD%A3%E9%98%B3%E9%97%A8%E4%B8%8B.png"  group-title="电视剧",正阳门下
+https://lunbo.ottiptv.cc/yy/1354931580
+#EXTINF:-1  tvg-name="正阳门下" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%AD%A3%E9%98%B3%E9%97%A8%E4%B8%8B.png"  group-title="电视剧",正阳门下
 http://alist.xicp.fun:35455/yy/1354931580#https://live.metshop.top/yy/1354931580
+#EXTINF:-1  tvg-name="我的前半生" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%88%91%E7%9A%84%E5%89%8D%E5%8D%8A%E7%94%9F.png"  group-title="电视剧",我的前半生
+https://lunbo.ottiptv.cc/yy/1382735564
 #EXTINF:-1  tvg-name="济公游记" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%8E%E5%85%AC%E6%B8%B8%E8%AE%B0.png"  group-title="电视剧",济公游记
 http://alist.xicp.fun:35455/yy/1355265814#http://43.138.170.29:35455/yy/1355265814
 #EXTINF:-1  tvg-name="康熙王朝" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E7%86%99%E7%8E%8B%E6%9C%9D.png"  group-title="电视剧",康熙王朝
@@ -4849,6 +4831,8 @@ http://173.208.234.146/live/lbkangxiwc.m3u8
 http://tv.zimtv.cn/tv/player/api/huya.php?id=11352940
 #EXTINF:-1  tvg-name="康熙王朝" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BA%B7%E7%86%99%E7%8E%8B%E6%9C%9D.png"  group-title="电视剧",康熙王朝
 http://alist.xicp.fun:35455/yy/1382736818#https://live.metshop.top/yy/1382736818
+#EXTINF:-1  tvg-name="大明王朝" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A7%E6%98%8E%E7%8E%8B%E6%9C%9D.png"  group-title="电视剧",大明王朝
+https://lunbo.ottiptv.cc/yy/1382736879
 #EXTINF:-1  tvg-name="爱情公寓" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93.png"  group-title="电视剧",爱情公寓
 http://173.208.234.146/live/vlaqgy.m3u8
 #EXTINF:-1  tvg-name="爱情公寓" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93.png"  group-title="电视剧",爱情公寓
@@ -4859,6 +4843,8 @@ http://live.ottiptv.cc/huya/11336726
 http://zzy789.xyz/douyu1.php?id=7495810
 #EXTINF:-1  tvg-name="纪晓岚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BA%AA%E6%99%93%E5%B2%9A.png"  group-title="电视剧",纪晓岚
 http://alist.xicp.fun:35455/yy/1382781415#https://live.metshop.top/yy/1382781415
+#EXTINF:-1  tvg-name="我的体育老师" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%88%91%E7%9A%84%E4%BD%93%E8%82%B2%E8%80%81%E5%B8%88.png"  group-title="电视剧",我的体育老师
+https://lunbo.ottiptv.cc/yy/1382745169
 #EXTINF:-1  tvg-name="中视经典综艺" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8%E7%BB%BC%E8%89%BA.png"  group-title="综艺频道",中视经典综艺
 https://www.youtube.com/watch?v=ADDSmXoPDY8
 #EXTINF:-1  tvg-name="开心麻花小品" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BC%80%E5%BF%83%E9%BA%BB%E8%8A%B1%E5%B0%8F%E5%93%81.png"  group-title="综艺频道",开心麻花小品
@@ -4972,17 +4958,23 @@ http://live.xmcdn.com/live/57/64.m3u8
 #EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育频道",五星体育
 http://api2.52tb.xyz/info?id=375&token=20230120rdbtgv
 #EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育频道",五星体育
-http://180.154.73.187:58888/rtp/233.18.204.58:5140
+http://180.165.56.206:4022/rtp/233.18.204.58:5140
 #EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育频道",五星体育
-http://180.165.12.42:50001/tsfile/live/0001_41.m3u8?key=txiptv&playlive=1&authid=0
+http://180.165.58.191:4022/rtp/233.18.204.58:5140
+#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育频道",五星体育
+http://180.154.73.187:58888/rtp/233.18.204.58:5140
 #EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育频道",五星体育
 http://180.154.73.87:58888/rtp/233.18.204.58:5140
 #EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育频道",五星体育
-http://121.199.48.54/live1/jsbv2b.m3u8?id=wxtyhd&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://180.165.51.187:4022/rtp/233.18.204.58:5140
 #EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育频道",五星体育
-http://121.199.48.54/live1/jsbv1.m3u8?id=wxtyhd&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://180.165.12.42:50001/tsfile/live/0001_41.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育频道",五星体育
-http://38.75.136.137:82/live2/shkk.m3u8?id=wxtyhd&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=wxtyhd&usign=rZ3q6CQzh_zqnL_pM80-yg
+#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育频道",五星体育
+http://121.199.48.54/live1/jsbv1.m3u8?id=wxtyhd&usign=rZ3q6CQzh_zqnL_pM80-yg
+#EXTINF:-1  tvg-name="五星体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png"  group-title="体育频道",五星体育
+http://38.75.136.137:82/live2/shkk.m3u8?id=wxtyhd&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png"  group-title="体育频道",劲爆体育
 http://198.204.228.26/live/jbtyhd.m3u8
 #EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png"  group-title="体育频道",劲爆体育
@@ -5002,13 +4994,11 @@ http://8.138.7.223/tv/migu3.php?id=jbty
 #EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png"  group-title="体育频道",劲爆体育
 http://8.138.7.223/tv/migu.php?id=jbty
 #EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png"  group-title="体育频道",劲爆体育
-http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&amp;playlive=0&amp;authid=0
-#EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png"  group-title="体育频道",劲爆体育
 http://120.238.84.45:9901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png"  group-title="体育频道",劲爆体育
-http://121.199.48.54/live1/jsbv2b.m3u8?id=jbtyhd&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jbtyhd&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="劲爆体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8A%B2%E7%88%86%E4%BD%93%E8%82%B2.png"  group-title="体育频道",劲爆体育
-http://121.199.48.54/live1/jsbv1.m3u8?id=jbtyhd&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=jbtyhd&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="咪咕体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%92%AA%E5%92%95%E4%BD%93%E8%82%B2.png"  group-title="体育频道",咪咕体育
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226398/index.m3u8
 #EXTINF:-1  tvg-name="广东体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png"  group-title="体育频道",广东体育
@@ -5072,11 +5062,9 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=jcjj
 #EXTINF:-1  tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png"  group-title="体育频道",睛彩竞技
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=jcjj
 #EXTINF:-1  tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png"  group-title="体育频道",睛彩竞技
-http://14.145.187.183:4022/rtp/239.77.1.20:5146
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jcjj&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png"  group-title="体育频道",睛彩竞技
-http://121.199.48.54/live1/jsbv2b.m3u8?id=jcjj&usign=B9DxNmeS96QQK0Bydk1dPQ
-#EXTINF:-1  tvg-name="睛彩竞技" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AB%9E%E6%8A%80.png"  group-title="体育频道",睛彩竞技
-http://121.199.48.54/live1/jsbv1.m3u8?id=jcjj&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=jcjj&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育频道",睛彩篮球
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226469/index.m3u8
 #EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育频道",睛彩篮球
@@ -5100,15 +5088,15 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=jclq
 #EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育频道",睛彩篮球
 http://114.254.36.150:8888/rtp/239.3.1.126:8001
 #EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育频道",睛彩篮球
+http://114.254.95.167:4022/rtp/239.3.1.126:8001
+#EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育频道",睛彩篮球
 http://124.235.218.154:8800/rtp/239.37.0.38:5540
 #EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育频道",睛彩篮球
-http://14.145.187.183:4022/rtp/239.77.1.21:5146
+http://123.118.52.88:8686/rtp/239.3.1.126:8001
 #EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育频道",睛彩篮球
-http://124.64.217.222:8686/rtp/239.3.1.126:8001
+http://121.199.48.54/live1/jsbv2b.m3u8?id=jclq&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育频道",睛彩篮球
-http://121.199.48.54/live1/jsbv2b.m3u8?id=jclq&usign=B9DxNmeS96QQK0Bydk1dPQ
-#EXTINF:-1  tvg-name="睛彩篮球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%AF%AE%E7%90%83.png"  group-title="体育频道",睛彩篮球
-http://121.199.48.54/live1/jsbv1.m3u8?id=jclq&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=jclq&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="睛彩羽毛球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%9D%9B%E5%BD%A9%E7%BE%BD%E6%AF%9B%E7%90%83.png"  group-title="体育频道",睛彩羽毛球
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=spzlFo&tk=FgM0vQMejxvG
 #EXTINF:-1  tvg-name="辽宁体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E4%BD%93%E8%82%B2.png"  group-title="体育频道",辽宁体育
@@ -5126,15 +5114,15 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=lnty&usign=v86cak0v3OACGPqNp9J4Nw
 #EXTINF:-1  tvg-name="辽宁体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E4%BD%93%E8%82%B2.png"  group-title="体育频道",辽宁体育
 http://119.29.233.26:1234/962067526#,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnty
 #EXTINF:-1  tvg-name="辽宁体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E4%BD%93%E8%82%B2.png"  group-title="体育频道",辽宁体育
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lnty3m&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lnty3m&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="辽宁体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E4%BD%93%E8%82%B2.png"  group-title="体育频道",辽宁体育
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lnty&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv2b.m3u8?id=lnty&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="辽宁体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E4%BD%93%E8%82%B2.png"  group-title="体育频道",辽宁体育
-http://121.199.48.54/live1/jsbv1.m3u8?id=lnty3m&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=lnty3m&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="辽宁体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E4%BD%93%E8%82%B2.png"  group-title="体育频道",辽宁体育
-http://121.199.48.54/live1/jsbv1.m3u8?id=lnty&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://121.199.48.54/live1/jsbv1.m3u8?id=lnty&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="辽宁体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E4%BD%93%E8%82%B2.png"  group-title="体育频道",辽宁体育
-kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnty&usign=B9DxNmeS96QQK0Bydk1dPQ
+kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnty&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="风云足球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png"  group-title="体育频道",风云足球
 http://192.151.150.154/live/fyzq.m3u8
 #EXTINF:-1  tvg-name="风云足球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png"  group-title="体育频道",风云足球
@@ -5156,7 +5144,11 @@ http://8.138.7.223/tv/migu3.php?id=mlzq
 #EXTINF:-1  tvg-name="魅力足球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png"  group-title="体育频道",魅力足球
 http://8.138.7.223/tv/migu.php?id=mlzq
 #EXTINF:-1  tvg-name="魅力足球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png"  group-title="体育频道",魅力足球
-http://117.8.140.103:8834/rtp/225.1.1.137:5002
+http://111.167.224.156:4022/rtp/225.1.1.137:5002
+#EXTINF:-1  tvg-name="魅力足球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png"  group-title="体育频道",魅力足球
+http://117.9.45.217:4022/rtp/225.1.1.137:5002
+#EXTINF:-1  tvg-name="魅力足球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%AD%85%E5%8A%9B%E8%B6%B3%E7%90%83.png"  group-title="体育频道",魅力足球
+http://171.8.138.140:8800/rtp/239.16.20.113:11130
 #EXTINF:-1  tvg-name="咪咕视频" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png"  group-title="咪咕直播",咪咕视频
 http://kkk.888.3116598.xyz/api.php?n=tttt&id=bRumHS&tk=FgM0vQMejxvG
 #EXTINF:-1  tvg-name="咪咕体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%92%AA%E5%92%95%E4%BD%93%E8%82%B2.png"  group-title="咪咕直播",咪咕体育
@@ -5324,15 +5316,19 @@ http://39.77.161.195:4002/rtp/239.253.254.95:8000
 #EXTINF:-1  tvg-name="游戏风云" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png"  group-title="游戏频道",游戏风云
 http://8.138.7.223/tv/migu.php?id=yxfy
 #EXTINF:-1  tvg-name="游戏风云" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png"  group-title="游戏频道",游戏风云
-http://1.56.158.197:4022/rtp/229.58.190.114:5000
+http://111.167.224.156:4022/rtp/225.1.1.135:5002
 #EXTINF:-1  tvg-name="游戏风云" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png"  group-title="游戏频道",游戏风云
-http://124.235.218.154:8800/rtp/239.37.0.243:5540
+http://117.9.45.217:4022/rtp/225.1.1.135:5002
 #EXTINF:-1  tvg-name="游戏风云" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png"  group-title="游戏频道",游戏风云
-http://27.223.9.202:4001/rtp/239.253.254.95:8000
+http://171.8.138.140:8800/rtp/239.16.20.112:11120
 #EXTINF:-1  tvg-name="游戏风云" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png"  group-title="游戏频道",游戏风云
-http://121.199.48.54/live1/jsbv2b.m3u8?id=yxfyhd&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://180.154.73.187:58888/rtp/233.18.204.44:5140
 #EXTINF:-1  tvg-name="游戏风云" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png"  group-title="游戏频道",游戏风云
-http://121.199.48.54/live1/jsbv1.m3u8?id=yxfyhd&usign=B9DxNmeS96QQK0Bydk1dPQ
+http://39.77.160.41:4002/rtp/239.253.254.95:8000
+#EXTINF:-1  tvg-name="游戏风云" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png"  group-title="游戏频道",游戏风云
+http://121.199.48.54/live1/jsbv2b.m3u8?id=yxfyhd&usign=rZ3q6CQzh_zqnL_pM80-yg
+#EXTINF:-1  tvg-name="游戏风云" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png"  group-title="游戏频道",游戏风云
+http://121.199.48.54/live1/jsbv1.m3u8?id=yxfyhd&usign=rZ3q6CQzh_zqnL_pM80-yg
 #EXTINF:-1  tvg-name="「虎牙」DOTA2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E3%80%8C%E8%99%8E%E7%89%99%E3%80%8DDOTA2.png"  group-title="游戏频道",「虎牙」DOTA2
 https://live.iill.top/huya/660118
 #EXTINF:-1  tvg-name="「虎牙」DOTA2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E3%80%8C%E8%99%8E%E7%89%99%E3%80%8DDOTA2.png"  group-title="游戏频道",「虎牙」DOTA2
